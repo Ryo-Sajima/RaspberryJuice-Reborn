@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "raspberryjuice_reborn",
+	"version": "${version}",
+	"name": "RaspberryJuice Reborn",
+	"description": "Bridge that exposes a simple JSON TCP API to control Minecraft from Python.",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": ""
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/modid/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.jam.RaspberryJuiceRebornMod"
+		],
+		"client": [
+			"com.jam.client.RaspberryJuiceRebornClient"
+		]
+	},
+	"mixins": [],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
